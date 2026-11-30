@@ -18,7 +18,6 @@ const addTask = () => {
 
     // Agar input empty ho toh kuch mat karo
    
-
     // Naya li element banao
     let li = document.createElement("li");
 
