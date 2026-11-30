@@ -17,10 +17,7 @@ const addTask = () => {
     let taskText = taskInput.value.trim();
 
     // Agar input empty ho toh kuch mat karo
-    if (taskText === "") {
-        alert("Please enter a task!");
-        return;
-    }
+   
 
     // Naya li element banao
     let li = document.createElement("li");
